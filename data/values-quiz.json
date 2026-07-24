@@ -1,0 +1,38 @@
+{
+  "scale": ["Strongly disagree", "Disagree", "Neutral", "Agree", "Strongly agree"],
+  "values": [
+    "Achievement","Adventure","Autonomy","Balance","Compassion","Community","Creativity","Curiosity","Discipline","Family","Freedom","Growth","Health","Honesty","Knowledge","Leadership","Learning","Loyalty","Recognition","Responsibility","Security","Service","Spirituality","Stability","Teamwork"
+  ],
+  "questions": [
+    {"id":"q1","text":"I feel energised when I can master a difficult challenge.","weights":{"Achievement":2,"Growth":1,"Discipline":1}},
+    {"id":"q2","text":"I prefer choices that leave room for discovery and new experiences.","weights":{"Adventure":2,"Curiosity":1,"Freedom":1}},
+    {"id":"q3","text":"I do my best work when I can decide how to approach it.","weights":{"Autonomy":2,"Freedom":1,"Creativity":1}},
+    {"id":"q4","text":"Protecting time for rest, relationships and work matters to me.","weights":{"Balance":2,"Health":1,"Family":1}},
+    {"id":"q5","text":"When someone struggles, I naturally want to understand and support them.","weights":{"Compassion":2,"Service":1,"Community":1}},
+    {"id":"q6","text":"I want my efforts to strengthen the groups and places I belong to.","weights":{"Community":2,"Teamwork":1,"Service":1}},
+    {"id":"q7","text":"I enjoy producing original ideas, designs or solutions.","weights":{"Creativity":2,"Autonomy":1,"Curiosity":1}},
+    {"id":"q8","text":"I often investigate a topic simply because I want to understand it.","weights":{"Curiosity":2,"Knowledge":1,"Learning":1}},
+    {"id":"q9","text":"I respect routines that help me act even when motivation is low.","weights":{"Discipline":2,"Responsibility":1,"Achievement":1}},
+    {"id":"q10","text":"Important decisions should consider their effect on my family.","weights":{"Family":2,"Loyalty":1,"Security":1}},
+    {"id":"q11","text":"Having meaningful choice in how I live is more important than status.","weights":{"Freedom":2,"Autonomy":1,"Balance":1}},
+    {"id":"q12","text":"I actively seek feedback and experiences that help me improve.","weights":{"Growth":2,"Learning":1,"Achievement":1}},
+    {"id":"q13","text":"I am willing to change plans to protect physical and mental wellbeing.","weights":{"Health":2,"Balance":1,"Stability":1}},
+    {"id":"q14","text":"I would rather be truthful than gain an advantage through deception.","weights":{"Honesty":2,"Responsibility":1,"Loyalty":1}},
+    {"id":"q15","text":"Building accurate understanding is rewarding in itself.","weights":{"Knowledge":2,"Curiosity":1,"Learning":1}},
+    {"id":"q16","text":"I am comfortable taking responsibility for direction and decisions.","weights":{"Leadership":2,"Responsibility":1,"Achievement":1}},
+    {"id":"q17","text":"Learning something new makes a day feel worthwhile.","weights":{"Learning":2,"Growth":1,"Knowledge":1}},
+    {"id":"q18","text":"I stand by people and commitments that deserve my trust.","weights":{"Loyalty":2,"Family":1,"Teamwork":1}},
+    {"id":"q19","text":"Being recognised for excellent work is meaningful to me.","weights":{"Recognition":2,"Achievement":1,"Leadership":1}},
+    {"id":"q20","text":"I want others to be able to rely on what I promise.","weights":{"Responsibility":2,"Honesty":1,"Discipline":1}},
+    {"id":"q21","text":"Predictable resources and a safe foundation help me thrive.","weights":{"Security":2,"Stability":1,"Family":1}},
+    {"id":"q22","text":"I want my skills to improve someone else's life.","weights":{"Service":2,"Compassion":1,"Community":1}},
+    {"id":"q23","text":"A sense of connection to something larger helps guide my choices.","weights":{"Spirituality":2,"Community":1,"Compassion":1}},
+    {"id":"q24","text":"I value steady routines and dependable surroundings.","weights":{"Stability":2,"Security":1,"Balance":1}},
+    {"id":"q25","text":"Shared success feels better when people contribute and communicate well.","weights":{"Teamwork":2,"Community":1,"Leadership":1}},
+    {"id":"q26","text":"When plans change unexpectedly, I can accept some uncertainty if it supports growth.","weights":{"Adventure":1,"Growth":2,"Stability":-1}},
+    {"id":"q27","text":"I would continue meaningful work even if nobody praised it.","weights":{"Service":1,"Autonomy":1,"Recognition":-1,"Honesty":1}},
+    {"id":"q28","text":"I prefer long-term dependability over short-term excitement.","weights":{"Stability":2,"Security":1,"Adventure":-1}},
+    {"id":"q29","text":"I make room for other people's ideas even when I could lead alone.","weights":{"Teamwork":2,"Compassion":1,"Leadership":1}},
+    {"id":"q30","text":"I feel responsible for using what I know carefully and accurately.","weights":{"Knowledge":1,"Responsibility":2,"Honesty":1}}
+  ]
+}
